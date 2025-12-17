@@ -6,16 +6,17 @@ import jakarta.persistence.*;
 import java.util.List;
 
 @Entity
-@Table (name = "tb_product")
+@Table(name = "tb_product")
 public class Product {
 
     @Id
-    @GeneratedValue (strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
 
     private String name;
 
     private String description;
+
 
     private String foto;
 
@@ -28,7 +29,7 @@ public class Product {
     @ManyToOne
     @JsonIgnoreProperties("product")
     private Category category;
-    
+
 
     public long getId() {
         return id;

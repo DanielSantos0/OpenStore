@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="898f6a1a-1815-4635-b07b-9282c3a65510" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/saveactions_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/request/ProductRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/request/ProductUpdate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/request/UserUpdate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/OpenStore/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/OpenStore/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/controller/CategoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/controller/CategoryController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/controller/ProductController.java" beforeDir="false" afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/controller/ProductController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/controller/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/model/Product.java" beforeDir="false" afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/model/Product.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/model/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/model/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/repository/CategoryRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/repository/CategoryRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/repository/ProductRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/OpenStore/src/main/java/com/ecommerce/OpenStore/repository/ProductRepository.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://$MAVEN_REPOSITORY$/org/springframework/spring-web/7.0.1/spring-web-7.0.1-sources.jar!/org/springframework/http/ResponseEntity.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="jar://$MAVEN_REPOSITORY$/org/springframework/spring-web/7.0.1/spring-web-7.0.1-sources.jar!/org/springframework/web/bind/annotation/GetMapping.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="36wo09MIEsHquFwlDUUudhC7Rd6" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.OpenStoreApplication.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/danie/Desktop/Projetos/OpenStore&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.saveactions&quot;
+  }
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="898f6a1a-1815-4635-b07b-9282c3a65510" name="Changes" comment="" />
+      <created>1765926769532</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765926769532</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

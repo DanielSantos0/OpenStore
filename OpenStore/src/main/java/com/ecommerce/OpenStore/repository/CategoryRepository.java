@@ -8,5 +8,5 @@ import java.util.List;
 
 @Repository
 public interface CategoryRepository extends JpaRepository<Category, Long> {
-    public List<Category> findAllByName(String name);
+    public List<Category> findAllByNomeContainingIgnoreCase(String name);
 }

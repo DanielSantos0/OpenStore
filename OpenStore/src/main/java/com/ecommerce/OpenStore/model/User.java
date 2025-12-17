@@ -21,7 +21,7 @@ public class User {
 
     private String name;
 
-    private String lasName;
+    private String lastName;
 
     private String email;
 
@@ -30,6 +30,17 @@ public class User {
     private String foto;
 
     private String cpf;
+
+    @OneToMany(mappedBy = "createFor", cascade = CascadeType.ALL)
+    private List<Product> SellProducts = new ArrayList<>();
+
+    @ManyToOne(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+    @JoinTable(
+            name = "orders",
+            joinColumns = @JoinColumn(name = "customer_id"),
+            inverseJoinColumns = @JoinColumn(name = "product_id")
+    )
+    private List<Product> Orders = new ArrayList<>();
 
     public long getId() {
         return id;
@@ -55,12 +66,12 @@ public class User {
         this.name = name;
     }
 
-    public String getLasName() {
-        return lasName;
+    public String getLastName() {
+        return lastName;
     }
 
-    public void setLasName(String lasName) {
-        this.lasName = lasName;
+    public void setLastName(String lasName) {
+        this.lastName = lasName;
     }
 
     public String getEmail() {
@@ -87,5 +98,19 @@ public class User {
         this.foto = foto;
     }
 
+    public List<Product> getOrders() {
+        return Orders;
+    }
 
+    public List<Product> getSellProducts() {
+        return SellProducts;
+    }
+
+    public void setSellProducts(List<Product> sellProducts) {
+        SellProducts = sellProducts;
+    }
+
+    public void setOrders(List<Product> orders) {
+        Orders = orders;
+    }
 }

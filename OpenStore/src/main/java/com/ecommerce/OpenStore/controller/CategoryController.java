@@ -22,17 +22,10 @@ public class CategoryController {
         return ResponseEntity.ok(repository.findAll());
     }
 
-//    @GetMapping("/{id}")
-//    public ResponseEntity<Category> getById(@PathVariable long id){
-//        return repository.findById(id).map(resp -> ResponseEntity.ok(resp))
-//                .orElse(ResponseEntity.notFound().build());
-//    }
-
     @GetMapping("/{name}")
     public ResponseEntity<List<Category>> getByName(@PathVariable String name) {
-        return ResponseEntity.ok(repository.findAllByName(name));
+        return ResponseEntity.ok(repository.findAllByNomeContainingIgnoreCase(name));
     }
-
 
     @PostMapping("/id")
     public ResponseEntity<Category> post(@RequestBody Category category){
@@ -48,7 +41,5 @@ public class CategoryController {
     public void delete(@PathVariable long id){
         repository.deleteById(id);
     }
-
-
 
 }
